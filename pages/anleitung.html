@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Anleitung – Poststadt</title>
+  <link rel="stylesheet" href="../css/style.css">
+  <style>
+    .guide{max-width:760px;margin:0 auto;padding:55px 24px 80px}.guide h1{font-size:48px}.guide h2{margin-top:38px}.guide p,.guide li{font-size:15px;line-height:1.8;color:#596b5e}.guide code{background:#fff2b5;padding:3px 5px}.guide a{font-weight:700}.guide .back{font-size:12px;text-decoration:none;letter-spacing:1px}
+  </style>
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">P<span>✳</span></span><span>POST<span class="brand-light">STADT</span><small>DEIN CODE IST UNTERWEGS</small></span></a><span class="topbar-label">ANLEITUNG</span></header>
+  <main class="guide">
+    <a class="back" href="../index.html">← ZURÜCK ZUR POSTSTADT</a>
+    <h1>Bereit für die <em>erste Tour?</em></h1>
+    <p>Hier lernst du JavaScript, indem du dem Posttöff Anweisungen gibst. Jede Mission hat eine eigene Datei und eine eigene Stadtvorschau.</p>
+    <h2>So funktioniert's</h2>
+    <ol>
+      <li>Wähle eine Mission und öffne die angegebene Datei im Ordner <code>uebungen</code> in deinem Code-Editor.</li>
+      <li>Lies den Auftrag und ändere den JavaScript-Code. Speichere die Datei.</li>
+      <li>Klicke bei der Vorschau auf <strong>Neu laden</strong>. Deine Änderungen werden sichtbar.</li>
+      <li>Probiere Dinge aus! Falls ein Fehler erscheint, prüfe zum Beispiel Anführungszeichen und Klammern.</li>
+    </ol>
+    <h2>Deine Stadt-Befehle</h2>
+    <ul>
+      <li><code>zeigeNachricht("Hallo!");</code> zeigt einen Text in der Stadt an.</li>
+      <li><code>fahreZu("haus1");</code> fährt auf den Strassen zum Briefkasten. Ziele: <code>post</code> und <code>haus1</code> bis <code>haus9</code>.</li>
+      <li><code>liefere("haus1");</code> stellt bei einem Haus zu. Falls nötig, fährt der Töff zuerst zum Briefkasten. Erlaubt sind <code>haus1</code> bis <code>haus9</code>.</li>
+    </ul>
+    <p>Fahrten, Zustellungen und Nachrichten werden in der Reihenfolge deiner Befehle angezeigt. Du kannst dieselben Befehle mehrmals verwenden. Jede Mission startet mit einer eigenen Stadt: Änderungen an einer Übungsdatei verändern die anderen Missionen nicht. Verwende für die Übungen die Stadt-Befehle; direkter Zugriff auf die Webseite und verzögerte Befehle mit <code>setTimeout</code> sind nicht vorgesehen.</p>
+    <h2>Wenn etwas nicht klappt</h2>
+    <p>Eine Fehlermeldung erscheint direkt in der betroffenen Vorschau. Korrigiere den Code, speichere und lade diese Vorschau neu. Die Übungen laufen getrennt von der Hauptseite. Dauert die Ausführung zu lange, zum Beispiel wegen einer Endlosschleife, wird sie nach fünf Sekunden abgebrochen.</p>
+    <p>Wenn die Seite nicht richtig geladen wird, starte einen lokalen Webserver wie in der Datei <code>README.md</code> beschrieben.</p>
+  </main>
+</body>
+</html>

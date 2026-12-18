@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#ffcc00">
+  <title>Poststadt – Dein Code ist unterwegs</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html" aria-label="Poststadt Startseite">
+      <span class="brand-mark" aria-hidden="true">P<span>✳</span></span>
+      <span>POST<span class="brand-light">STADT</span><small>DEIN CODE IST UNTERWEGS</small></span>
+    </a>
+    <span class="topbar-label"><span class="status-dot"></span> DEIN SCHNUPPERTAG</span>
+  </header>
+
+  <main class="layout">
+    <aside class="sidebar" aria-label="Übersicht der Übungen">
+      <div class="sidebar-heading">DEINE MISSIONEN <span>01 — 10</span></div>
+      <nav class="mission-nav" aria-label="Übung auswählen">
+        <button type="button" class="mission-button active" data-mission="1" aria-current="step"><span class="mission-number">01</span><span><strong>Hallo, Poststadt!</strong><small>Variablen</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="2"><span class="mission-number">02</span><span><strong>Ab auf den Töff</strong><small>Funktionsaufrufe</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="3"><span class="mission-number">03</span><span><strong>Post für dich</strong><small>Bedingungen</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="4"><span class="mission-number">04</span><span><strong>Die grosse Runde</strong><small>Schleifen &amp; Listen</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="5"><span class="mission-number">05</span><span><strong>Dein eigener Plan</strong><small>Funktionen</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="6"><span class="mission-number">06</span><span><strong>Pakete zählen</strong><small>Zahlen &amp; Vergleiche</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="7"><span class="mission-number">07</span><span><strong>Ein Haus auslassen</strong><small>Schleife &amp; Bedingung</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="8"><span class="mission-number">08</span><span><strong>Tourenbericht</strong><small>Zähler</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="9"><span class="mission-number">09</span><span><strong>Eine Sendung</strong><small>Objekte</small></span><span class="mission-arrow">↗</span></button>
+        <button type="button" class="mission-button" data-mission="10"><span class="mission-number">10</span><span><strong>Die Sortiertour</strong><small>Objekte &amp; Funktionen</small></span><span class="mission-arrow">↗</span></button>
+      </nav>
+      <a class="guide-link" href="pages/anleitung.html">ANLEITUNG &amp; BEFEHLE ↗</a>
+    </aside>
+
+    <div class="content">
+      <section class="mission-panel" data-panel="1" aria-labelledby="title-1">
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 1 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 1" src="pages/stadt.html?uebung=1" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">01 <span>/ VARIABLEN</span></div><h3 id="title-1">Hallo, Poststadt!</h3><p>Jede gute Tour beginnt mit einer Begrüssung. Was soll dein Pösteler sagen?</p><div class="task-box"><strong><span>↗</span> DEIN AUFTRAG</strong><p>Öffne die Datei und ändere den Text zwischen den Anführungszeichen. Lade danach die Vorschau neu.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/01-begruessung.js</code><div class="task-tip"><b>TIPP</b> Text steht in JavaScript zwischen <code>" "</code>.</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="2" aria-labelledby="title-2" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 2 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 2" data-src="pages/stadt.html?uebung=2" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">02 <span>/ FUNKTIONSAUFRUFE</span></div><h3 id="title-2">Ab auf den Töff.</h3><p>Der Pösteler ist startklar. Du bestimmst, wohin die Reise geht.</p><div class="task-box"><strong><span>↗</span> DEIN AUFTRAG</strong><p>Ändere das Ziel von <code>"post"</code> zu <code>"haus1"</code>. Probiere danach auch <code>"haus2"</code> und <code>"haus3"</code> aus.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/02-fahrt.js</code><div class="task-tip"><b>TIPP</b> Der Wert in der Klammer ist das Ziel.</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="3" aria-labelledby="title-3" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 3 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 3" data-src="pages/stadt.html?uebung=3" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">03 <span>/ BEDINGUNGEN</span></div><h3 id="title-3">Post für dich.</h3><p>Ein Brief wartet auf seine Zustellung. Ist er schon bereit?</p><div class="task-box"><strong><span>↗</span> DEIN AUFTRAG</strong><p>Setze <code>briefBereit</code> auf <code>true</code>. Beobachte, wie die Bedingung entscheidet, ob zugestellt wird.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/03-bedingung.js</code><div class="task-tip"><b>TIPP</b> <code>true</code> bedeutet wahr, <code>false</code> bedeutet falsch.</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="4" aria-labelledby="title-4" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 4 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 4" data-src="pages/stadt.html?uebung=4" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">04 <span>/ SCHLEIFEN &amp; LISTEN</span></div><h3 id="title-4">Die grosse Runde.</h3><p>Heute wartet an mehreren Häusern Post. Eine Schleife hilft dir dabei.</p><div class="task-box"><strong><span>↗</span> DEIN AUFTRAG</strong><p>Ergänze die Liste um <code>"haus2"</code> und <code>"haus3"</code>. Die Schleife besucht jedes Haus in der Liste.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/04-schleife.js</code><div class="task-tip"><b>TIPP</b> Trenne Einträge in einer Liste mit einem Komma.</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="5" aria-labelledby="title-5" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 5 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 5" data-src="pages/stadt.html?uebung=5" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">05 <span>/ FUNKTIONEN</span></div><h3 id="title-5">Dein eigener Plan.</h3><p>Eine Funktion fasst mehrere Schritte unter einem Namen zusammen.</p><div class="task-box"><strong><span>↗</span> DEIN AUFTRAG</strong><p>Ergänze die Funktion mit einem Aufruf von <code>liefere(ziel)</code>. Rufe sie danach für ein weiteres Haus auf.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/05-funktion.js</code><div class="task-tip"><b>TIPP</b> Eine Funktion kann mehrmals aufgerufen werden.</div></div>
+        </div>
+      </section>
+
+      <section class="mission-panel" data-panel="6" aria-labelledby="title-6" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 6 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 6" data-src="pages/stadt.html?uebung=6" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">06 <span>/ ZAHLEN &amp; VERGLEICHE</span></div><h3 id="title-6">Pakete zählen</h3><p>Für Haus 4 werden mindestens zwei Pakete benötigt.</p><div class="task-box"><strong>DEIN AUFTRAG</strong><p>Ändere <code>pakete</code> auf <code>2</code>. Der Vergleich <code>&gt;=</code> prüft, ob genügend Pakete da sind.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/06-menge.js</code><div class="task-tip"><b>TIPP</b> Zahlen brauchen keine Anführungszeichen.</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="7" aria-labelledby="title-7" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 7 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 7" data-src="pages/stadt.html?uebung=7" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">07 <span>/ SCHLEIFE &amp; BEDINGUNG</span></div><h3 id="title-7">Ein Haus auslassen</h3><p>Nicht jedes Haus braucht heute Post.</p><div class="task-box"><strong>DEIN AUFTRAG</strong><p>Ändere die Bedingung so, dass Haus 2 ausgelassen wird. Haus 1 und 3 sollen Post erhalten.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/07-auswahl.js</code><div class="task-tip"><b>TIPP</b> <code>!==</code> bedeutet «ist nicht gleich».</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="8" aria-labelledby="title-8" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 8 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 8" data-src="pages/stadt.html?uebung=8" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">08 <span>/ ZÄHLER</span></div><h3 id="title-8">Tourenbericht</h3><p>Wie viele Häuser hat der Pösteler beliefert?</p><div class="task-box"><strong>DEIN AUFTRAG</strong><p>Erhöhe <code>anzahl</code> in der Schleife nach jeder Zustellung um eins. Am Ende soll die Nachricht 3 anzeigen.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/08-zaehlen.js</code><div class="task-tip"><b>TIPP</b> Mit <code>anzahl++;</code> erhöhst du die Zahl um eins.</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="9" aria-labelledby="title-9" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 9 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 9" data-src="pages/stadt.html?uebung=9" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">09 <span>/ OBJEKTE</span></div><h3 id="title-9">Eine Sendung</h3><p>Ein Objekt speichert Ziel und Status einer Sendung zusammen.</p><div class="task-box"><strong>DEIN AUFTRAG</strong><p>Setze <code>bereit</code> auf <code>true</code> und ändere das Ziel auf <code>"haus6"</code>.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/09-objekt.js</code><div class="task-tip"><b>TIPP</b> Mit <code>sendung.ziel</code> liest du das Ziel aus.</div></div>
+        </div>
+      </section>
+      <section class="mission-panel" data-panel="10" aria-labelledby="title-10" hidden>
+        <div class="workspace">
+          <div class="preview"><div class="preview-bar"><strong>POSTSTADT / LIVE-ANSICHT</strong><button type="button" class="reload" aria-label="Vorschau von Mission 10 neu laden">↻ <span>NEU LADEN</span></button></div><iframe title="Stadtvorschau Mission 10" data-src="pages/stadt.html?uebung=10" sandbox="allow-scripts"></iframe></div>
+          <div class="task"><div class="task-label">10 <span>/ OBJEKTE &amp; FUNKTIONEN</span></div><h3 id="title-10">Die Sortiertour</h3><p>Eine Liste enthält mehrere Sendungen. Nur bereite Sendungen kommen auf die Tour.</p><div class="task-box"><strong>DEIN AUFTRAG</strong><p>Ergänze in der Funktion die Bedingung <code>if (sendung.bereit)</code> um Fahrt und Zustellung. Haus 7 und 9 erhalten Post, Haus 8 nicht.</p></div><div class="file-label">DEINE DATEI</div><code>uebungen/10-tour.js</code><div class="task-tip"><b>TIPP</b> Nutze <code>sendung.ziel</code> als Ziel für beide Befehle.</div></div>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

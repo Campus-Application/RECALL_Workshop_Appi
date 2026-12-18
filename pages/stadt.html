@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="de-CH">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Poststadt Vorschau</title>
+  <link rel="stylesheet" href="../css/stadt.css">
+  <script src="../js/stadt.js" defer></script>
+</head>
+<body>
+  <div class="city" aria-label="Poststadt mit Strassen, Poststelle, Häusern und Posttöff">
+    <div class="park park-one"><span>✳</span><span>✳</span><span>✳</span><small>STADTPARK</small></div>
+    <div class="park park-two"><span>✳</span><span>✳</span><span>✳</span><small>OBSTGARTEN</small></div>
+    <svg class="roads" id="roads" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
+    <div class="place post"><div class="building post-building"><span>POST</span></div><span class="place-name">POSTSTELLE</span></div>
+    <div class="place house house-one" id="haus1"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 1</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-two" id="haus2"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 2</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-three" id="haus3"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 3</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-four" id="haus4"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 4</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-five" id="haus5"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 5</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-six" id="haus6"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 6</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-seven" id="haus7"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 7</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-eight" id="haus8"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 8</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-nine" id="haus9"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 9</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place cafe"><div class="building landmark">AMBIENTE</div><span class="place-name">CAFÉ</span></div>
+    <div class="place market"><div class="building landmark">MARKT</div><span class="place-name">DORFLADEN</span></div>
+    <div class="place school"><div class="building landmark">ABC</div><span class="place-name">SCHULE</span></div>
+    <div class="place station"><div class="building landmark">SBB</div><span class="place-name">BAHNHOF</span></div>
+    <div class="fountain" aria-label="Brunnen"></div>
+    <div class="pond" aria-label="Weiher"></div>
+    <div class="bench bench-one" aria-label="Parkbank"></div><div class="bench bench-two" aria-label="Parkbank"></div>
+    <div class="flowers flowers-one" aria-hidden="true">✿ ✿ ✿</div><div class="flowers flowers-two" aria-hidden="true">✿ ✿ ✿</div><div class="flowers flowers-three" aria-hidden="true">✿ ✿ ✿</div>
+    <div class="garden garden-one" aria-hidden="true"></div><div class="garden garden-two" aria-hidden="true"></div>
+    <div class="parcel-stack" aria-label="Pakete bei der Post"><span></span><span></span><span></span></div>
+    <div class="tree tree-one">✳</div><div class="tree tree-two">✳</div><div class="tree tree-three">✳</div><div class="tree tree-four">✳</div><div class="tree tree-five">✳</div><div class="tree tree-six">✳</div><div class="tree tree-seven">✳</div><div class="tree tree-eight">✳</div>
+    <div class="scooter" id="scooter" role="img" aria-label="Posttöff"><svg viewBox="0 0 52 38" aria-hidden="true"><circle cx="11" cy="30" r="6" fill="#334239"/><circle cx="41" cy="30" r="6" fill="#334239"/><circle cx="11" cy="30" r="2" fill="#e4eadc"/><circle cx="41" cy="30" r="2" fill="#e4eadc"/><path d="M7 25h11l5-12h14l6 12h3v3H32l-4-7h-5l-3 7H7z" fill="#ffcc00" stroke="#bc9712" stroke-width="1"/><path d="M22 13h8l-1-3h-8zM37 13l-2-7h6" fill="none" stroke="#334239" stroke-width="2" stroke-linecap="round"/><rect x="4" y="12" width="13" height="12" rx="2" fill="#ffcc00" stroke="#bc9712"/><path d="M7 16h7" stroke="#334239" stroke-width="2"/></svg></div>
+    <div class="city-label"><span>✳</span> POSTSTADT <small>DEINE KLEINE WELT</small></div>
+    <div class="message" id="message" aria-live="polite">Bereit für deine nächste Mission!</div>
+    <div class="error" id="error" role="alert" hidden></div>
+  </div>
+</body>
+</html>

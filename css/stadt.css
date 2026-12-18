@@ -1,0 +1,51 @@
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif}
+.city{position:relative;width:100%;height:100vh;overflow:hidden;background:#dcebd4}
+.city:before{content:"";position:absolute;inset:0;background-image:radial-gradient(#bed6b4 1px,transparent 1px);background-size:18px 18px;opacity:.5}
+.roads{position:absolute;inset:0;width:100%;height:100%}
+.road-surface{stroke:#aabaae;stroke-width:6;stroke-linecap:round}
+.road-marking{stroke:#edf0dc;stroke-width:.2;stroke-dasharray:1.2 1;opacity:.85}
+.park{position:absolute;border:1px solid #c1d9b8;background:#cbe1c2;border-radius:45%;color:#96bf94;display:flex;align-items:center;justify-content:space-evenly;font-size:34px}
+.park small{position:absolute;bottom:15%;font-size:9px;letter-spacing:1px;color:#6b906b;font-weight:bold}
+.park-one{left:66%;top:58%;width:13%;height:10%}
+.park-two{left:42%;top:84%;width:16%;height:10%}
+.place{position:absolute;text-align:center;z-index:2;transform:translate(-50%,-50%)}
+.post{left:10%;top:14%}.house-one{left:29%;top:14%}.house-four{left:50%;top:14%}.house-five{left:72%;top:14%}
+.house-two{left:10%;top:38%}.house-six{left:29%;top:38%}.house-seven{left:72%;top:38%}
+.house-three{left:10%;top:64%}.house-eight{left:29%;top:64%}.house-nine{left:50%;top:64%}
+.cafe{left:91%;top:14%}.market{left:50%;top:38%}.school{left:91%;top:38%}.station{left:91%;top:64%}
+.building{position:relative;width:70px;height:58px;border-radius:4px;background:#f7f0dc;border:3px solid #f9f8e9;box-shadow:3px 4px 0 rgba(79,106,76,.15)}
+.post-building{background:#ffcf24;border-color:#ffe776;display:grid;place-items:center;color:#28312c;font-size:11px;letter-spacing:1px;font-weight:900}
+.post-building:before{content:"";position:absolute;top:-8px;width:82px;height:9px;background:#e5b719;border-radius:2px}
+.landmark{display:grid;place-items:center;background:#e7d6b8;color:#6d7667;font-size:11px;letter-spacing:1px;font-weight:bold}
+.market .landmark{background:#e8c1a8}.school .landmark{background:#c9d6cb}.station .landmark{background:#d2d7d0}
+.roof{position:absolute;height:13px;left:-5px;right:-5px;top:-9px;border-radius:3px;background:#d39575}
+.house-two .roof,.house-six .roof,.house-nine .roof{background:#a6aebf}
+.house-three .roof,.house-five .roof,.house-eight .roof{background:#d7ac75}
+.windows{position:absolute;left:12px;top:10px;color:#9ab9bb;letter-spacing:8px;font-size:17px}
+.door{position:absolute;bottom:0;left:28px;width:10px;height:15px;background:#c4a58c}
+.place-name{display:inline-block;margin-top:7px;background:#fffdf0;color:#738273;border-radius:2px;padding:4px 6px;font-size:9px;font-weight:bold;letter-spacing:.7px;white-space:nowrap}
+.delivered{display:none;position:absolute;right:-9px;top:-14px;background:#ffcc00;border:2px solid white;color:#25332a;width:23px;height:23px;border-radius:50%;font-weight:bold;font-size:15px;line-height:19px}
+.house.done .delivered{display:block}
+.mailbox{position:absolute;z-index:3;width:16px;height:20px;transform:translate(-50%,-50%);background:#f5c82b;border:2px solid #6c704f;border-radius:3px;box-shadow:1px 2px 0 #81977f}
+.mailbox:before{content:"";position:absolute;left:2px;right:2px;top:4px;border-top:2px solid #6c704f}
+.mailbox:after{content:"";position:absolute;width:3px;height:8px;left:5px;top:16px;background:#6c704f}
+.mailbox.filled{background:#ffdf60}.mailbox.filled:before{border-color:#fff}
+.fountain{position:absolute;left:47%;top:43%;width:32px;height:32px;border:5px solid #d5d4bd;border-radius:50%;background:#a7d6d5;box-shadow:inset 0 0 0 4px #c8e8df}
+.pond{position:absolute;left:72%;top:85%;width:11%;height:7%;border-radius:50%;background:#b1dad5;border:3px solid #c8e4d3;transform:rotate(-8deg)}
+.bench{position:absolute;width:35px;height:10px;border-top:5px solid #ae805e;border-bottom:3px solid #8a674e;z-index:1}
+.bench-one{left:69%;top:67%}.bench-two{left:46%;top:93%}
+.flowers{position:absolute;color:#e8a29a;font-size:16px;letter-spacing:3px}.flowers-one{left:30%;top:5%}.flowers-two{left:54%;top:57%}.flowers-three{left:6%;top:83%;color:#e2bf69}
+.garden{position:absolute;width:45px;height:27px;border:3px solid #becfae;background:repeating-linear-gradient(90deg,#aed39e 0 5px,#d8c6a3 5px 9px);border-radius:3px}
+.garden-one{left:32%;top:31%}.garden-two{left:72%;top:57%}
+.parcel-stack{position:absolute;left:5%;top:18%;display:flex;align-items:end;gap:2px}
+.parcel-stack span{width:13px;height:12px;background:#cba779;border:1px solid #ad8b65}.parcel-stack span:nth-child(2){height:17px}
+.tree{position:absolute;z-index:1;color:#8cb68a;text-shadow:2px 3px #7ca47a;font-size:36px}
+.tree-one{top:5%;left:37%}.tree-two{top:30%;left:52%}.tree-three{top:54%;left:4%}.tree-four{top:81%;left:15%}
+.tree-five{top:6%;left:80%}.tree-six{top:54%;left:90%}.tree-seven{top:84%;left:69%}.tree-eight{top:80%;left:31%}
+.scooter{position:absolute;z-index:4;left:18%;top:24%;width:40px;height:30px;transform:translate(-50%,-50%);filter:drop-shadow(2px 3px 1px #788d78)}
+.scooter svg{display:block;width:100%;height:100%}
+.city-label{position:absolute;top:13px;left:14px;z-index:3;background:rgba(255,255,255,.9);padding:9px 11px;font-size:10px;font-weight:bold;letter-spacing:1px;color:#45584a}
+.city-label span{color:#e8bc13;font-size:15px}.city-label small{display:block;font-size:7px;color:#a1ada2;margin:3px 0 0 19px;letter-spacing:.6px}
+.message,.error{position:absolute;z-index:5;bottom:12px;left:12px;max-width:calc(100% - 24px);padding:10px 14px;border-radius:3px;background:#fff;font-size:12px;color:#42574a;box-shadow:0 2px 8px #82977c33;overflow-wrap:anywhere}
+.error{bottom:auto;top:12px;left:auto;right:12px;background:#fff0eb;color:#9b3024;max-width:65%}
