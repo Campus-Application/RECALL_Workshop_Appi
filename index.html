@@ -7,6 +7,7 @@
   <title>Poststadt – Dein Code ist unterwegs</title>
   <link rel="stylesheet" href="css/style.css">
   <script src="js/app.js" defer></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
 </head>
 <body>
   <header class="topbar">
@@ -33,6 +34,12 @@
         <button type="button" class="mission-button" data-mission="10"><span class="mission-number">10</span><span><strong>Die Sortiertour</strong><small>Objekte &amp; Funktionen</small></span><span class="mission-arrow">↗</span></button>
       </nav>
       <a class="guide-link" href="pages/anleitung.html">ANLEITUNG &amp; BEFEHLE ↗</a>
+      <div class="container qr-container">
+        <h1>QR-Code ICT-Campus Test</h1>
+        <p>Scanne diesen QR-Code, um die aktuelle Webseite zu öffnen.</p>
+        <div id="url"></div>
+        <div id="qrcode"></div>
+      </div>
     </aside>
 
     <div class="content">
@@ -99,5 +106,25 @@
       </section>
     </div>
   </main>
+
+<script>
+    // Aktuelle URL ermitteln
+    const currentURL = window.location.href;
+ 
+    // URL anzeigen
+    document.getElementById("url").textContent = currentURL;
+ 
+    // QR-Code generieren
+    const qr = new QRCode(document.getElementById("qrcode"), {
+        text: currentURL,
+        width: 250,
+        height: 250,
+        colorDark: "#000000",
+        colorLight: "#ffffff",
+        correctLevel: QRCode.CorrectLevel.H
+    });
+</script>
+
+
 </body>
 </html>
