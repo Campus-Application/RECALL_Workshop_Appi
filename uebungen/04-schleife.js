@@ -1,5 +1,6 @@
-// Ergänze die Liste mit weiteren Häusern.
-let haeuser = ["haus1", "haus2", "haus3", "haus4", "haus5", "haus6", "haus7", "haus8", "haus9"];
+// Erweitere die Tour: Haus 1, Haus 2 und Haus 3 sollen Post erhalten.
+// Die Schleife besucht die Häuser in der Liste.
+let haeuser = ["haus1"];
 
 for (let haus of haeuser) {
   fahreZu(haus);

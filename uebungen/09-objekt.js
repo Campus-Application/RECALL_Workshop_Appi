@@ -1,6 +1,8 @@
+// Die Sendung soll bereit sein und an Haus 6 zugestellt werden.
+// Ändere die passenden Eigenschaften des Objekts.
 let sendung = {
-  ziel: "haus6",
-  bereit: true
+  ziel: "haus5",
+  bereit: false
 };
 
 if (sendung.bereit) {

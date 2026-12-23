@@ -1,5 +1,6 @@
-// Für Haus 4 sind mindestens zwei Pakete nötig.
-let pakete = 2;
+// Für Haus 4 müssen genügend Pakete bereit sein.
+// Ändere die Anzahl so, dass die Bedingung für die Zustellung erfüllt ist.
+let pakete = 1;
 
 if (pakete >= 2) {
   fahreZu("haus4");

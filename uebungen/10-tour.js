@@ -1,3 +1,5 @@
+// Ergänze den if-Block: Fahre nur mit bereiten Sendungen zum jeweiligen Ziel
+// und stelle sie dort zu. Haus 7 und 9 sollen Post erhalten, Haus 8 nicht.
 let sendungen = [
   { ziel: "haus7", bereit: true },
   { ziel: "haus8", bereit: false },
@@ -6,10 +8,8 @@ let sendungen = [
 
 function bearbeite(sendung) {
   if (sendung.bereit) {
-    fahreZu(sendung.ziel);
-    liefere(sendung.ziel);
+
   }
-  // Nur wenn die Sendung bereit ist: hinfahren und zustellen.
 }
 
 for (let sendung of sendungen) {

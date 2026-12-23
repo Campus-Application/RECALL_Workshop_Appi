@@ -1,5 +1,6 @@
 <!doctype html>
 <html lang="de-CH">
+
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,36 +8,114 @@
   <link rel="stylesheet" href="../css/stadt.css">
   <script src="../js/stadt.js" defer></script>
 </head>
+
 <body>
   <div class="city" aria-label="Poststadt mit Strassen, Poststelle, Häusern und Posttöff">
-    <div class="park park-one"><span>✳</span><span>✳</span><span>✳</span><small>STADTPARK</small></div>
-    <div class="park park-two"><span>✳</span><span>✳</span><span>✳</span><small>OBSTGARTEN</small></div>
+    <div class="park park-one" id="stadtpark"><span>✳</span><span>✳</span><span>✳</span><small>STADTPARK</small></div>
+    <div class="park park-two" id="obstgarten"><span>✳</span><span>✳</span><span>✳</span><small>OBSTGARTEN</small></div>
     <svg class="roads" id="roads" viewBox="0 0 100 100" preserveAspectRatio="none" aria-hidden="true"></svg>
-    <div class="place post"><div class="building post-building"><span>POST</span></div><span class="place-name">POSTSTELLE</span></div>
-    <div class="place house house-one" id="haus1"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 1</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-two" id="haus2"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 2</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-three" id="haus3"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 3</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-four" id="haus4"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 4</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-five" id="haus5"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 5</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-six" id="haus6"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 6</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-seven" id="haus7"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 7</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-eight" id="haus8"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 8</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place house house-nine" id="haus9"><div class="building"><span class="roof"></span><span class="windows">▮ ▮</span><span class="door"></span></div><span class="place-name">HAUS 9</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
-    <div class="place cafe"><div class="building landmark">AMBIENTE</div><span class="place-name">CAFÉ</span></div>
-    <div class="place market"><div class="building landmark">MARKT</div><span class="place-name">DORFLADEN</span></div>
-    <div class="place school"><div class="building landmark">ABC</div><span class="place-name">SCHULE</span></div>
-    <div class="place station"><div class="building landmark">SBB</div><span class="place-name">BAHNHOF</span></div>
+    <img class="tree tree-one" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree tree-two" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree tree-three" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree tree-four" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree tree-five" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree tree-six" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree tree-seven" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree tree-eight" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree tree-nine" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree tree-ten" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree tree-eleven" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree tree-twelve" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-back forest-01" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-back forest-02" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-back forest-03" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-back forest-04" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-back forest-05" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-middle forest-06" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-middle forest-07" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-middle forest-08" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-middle forest-09" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-middle forest-10" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-front forest-11" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-front forest-12" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-front forest-13" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-front forest-14" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-front forest-15" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-foreground forest-16" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-foreground forest-17" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-foreground forest-18" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-foreground forest-19" src="../images/tree1.png" alt="" aria-hidden="true">
+    <img class="tree south-forest-tree forest-foreground forest-20" src="../images/tree2.png" alt="" aria-hidden="true">
+    <img class="bush bush-one" src="../images/bush.png" alt="" aria-hidden="true">
+    <img class="bush bush-two" src="../images/bush.png" alt="" aria-hidden="true">
+    <img class="bush bush-three" src="../images/bush.png" alt="" aria-hidden="true">
+    <img class="bush bush-four" src="../images/bush.png" alt="" aria-hidden="true">
+    <img class="street-lamp lamp-one" src="../images/streetlantern.png" alt="" aria-hidden="true">
+    <img class="street-lamp lamp-two" src="../images/streetlantern.png" alt="" aria-hidden="true">
+    <img class="street-lamp lamp-three" src="../images/streetlantern.png" alt="" aria-hidden="true">
+    <img class="street-lamp lamp-four" src="../images/streetlantern.png" alt="" aria-hidden="true">
+    <img class="street-lamp lamp-five" src="../images/streetlantern.png" alt="" aria-hidden="true">
+    <img class="street-lamp lamp-six" src="../images/streetlantern.png" alt="" aria-hidden="true">
+    <img class="street-lamp lamp-seven" src="../images/streetlantern.png" alt="" aria-hidden="true">
+    <div class="place post" id="post"><img class="building" src="../images/postoffice.png" alt=""><span
+        class="place-name">POSTSTELLE</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-one" id="haus1"><img class="building" src="../images/house_type1.png" alt=""><span
+        class="place-name">HAUS 1</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-two" id="haus2"><img class="building" src="../images/house_type2.png" alt=""><span
+        class="place-name">HAUS 2</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-three" id="haus3"><img class="building" src="../images/house_type3.png" alt=""><span
+        class="place-name">HAUS 3</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-four" id="haus4"><img class="building" src="../images/house_type4.png" alt=""><span
+        class="place-name">HAUS 4</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-five" id="haus5"><img class="building" src="../images/house_type5.png" alt=""><span
+        class="place-name">HAUS 5</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-six" id="haus6"><img class="building" src="../images/house_type1.png" alt=""><span
+        class="place-name">HAUS 6</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-seven" id="haus7"><img class="building" src="../images/house_type2.png" alt=""><span
+        class="place-name">HAUS 7</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-eight" id="haus8"><img class="building" src="../images/house_type3.png" alt=""><span
+        class="place-name">HAUS 8</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place house house-nine" id="haus9"><img class="building" src="../images/house_type4.png" alt=""><span
+        class="place-name">HAUS 9</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place cafe" id="cafe"><img class="building" src="../images/cofe.png" alt=""><span
+        class="place-name">CAFÉ</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place market" id="dorfladen"><img class="building" src="../images/market.png" alt=""><span
+        class="place-name">DORFLADEN</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place school" id="schule"><img class="building" src="../images/school.png" alt=""><span
+        class="place-name">SCHULE</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
+    <div class="place station" id="bahnhof"><img class="building" src="../images/trainstation.png" alt=""><span
+        class="place-name">BAHNHOF</span><span class="delivered" aria-label="Post zugestellt">✓</span></div>
     <div class="fountain" aria-label="Brunnen"></div>
     <div class="pond" aria-label="Weiher"></div>
-    <div class="bench bench-one" aria-label="Parkbank"></div><div class="bench bench-two" aria-label="Parkbank"></div>
-    <div class="flowers flowers-one" aria-hidden="true">✿ ✿ ✿</div><div class="flowers flowers-two" aria-hidden="true">✿ ✿ ✿</div><div class="flowers flowers-three" aria-hidden="true">✿ ✿ ✿</div>
-    <div class="garden garden-one" aria-hidden="true"></div><div class="garden garden-two" aria-hidden="true"></div>
+    <img class="park-bench bench-one" src="../images/parcbench.png" alt="Parkbank">
+    <img class="park-bench bench-two" src="../images/parcbench.png" alt="Parkbank">
+    <div class="flowers flowers-one" aria-hidden="true">✿ ✿ ✿</div>
+    <div class="flowers flowers-two" aria-hidden="true">✿ ✿ ✿</div>
+    <div class="flowers flowers-three" aria-hidden="true">✿ ✿ ✿</div>
+    <div class="garden garden-one" aria-hidden="true"></div>
+    <div class="garden garden-two" aria-hidden="true"></div>
     <div class="parcel-stack" aria-label="Pakete bei der Post"><span></span><span></span><span></span></div>
-    <div class="tree tree-one">✳</div><div class="tree tree-two">✳</div><div class="tree tree-three">✳</div><div class="tree tree-four">✳</div><div class="tree tree-five">✳</div><div class="tree tree-six">✳</div><div class="tree tree-seven">✳</div><div class="tree tree-eight">✳</div>
-    <div class="scooter" id="scooter" role="img" aria-label="Posttöff"><svg viewBox="0 0 52 38" aria-hidden="true"><circle cx="11" cy="30" r="6" fill="#334239"/><circle cx="41" cy="30" r="6" fill="#334239"/><circle cx="11" cy="30" r="2" fill="#e4eadc"/><circle cx="41" cy="30" r="2" fill="#e4eadc"/><path d="M7 25h11l5-12h14l6 12h3v3H32l-4-7h-5l-3 7H7z" fill="#ffcc00" stroke="#bc9712" stroke-width="1"/><path d="M22 13h8l-1-3h-8zM37 13l-2-7h6" fill="none" stroke="#334239" stroke-width="2" stroke-linecap="round"/><rect x="4" y="12" width="13" height="12" rx="2" fill="#ffcc00" stroke="#bc9712"/><path d="M7 16h7" stroke="#334239" stroke-width="2"/></svg></div>
+    <img class="ambient-car" src="../images/car_right.png" alt="" aria-hidden="true">
+    <div class="flying-bird" aria-hidden="true"><svg viewBox="0 0 36 20">
+        <path d="M2 12c5-8 10-8 16 0 6-9 11-9 16-4" />
+      </svg></div>
+    <div class="mailbox-checker" aria-hidden="true"><span class="checker-head"></span><span
+        class="checker-body"></span><span class="checker-arm"></span><span class="checker-leg"></span></div>
+    <div class="pond-fish" aria-hidden="true"></div>
+    <div class="scooter" id="scooter" role="img" aria-label="Posttöff"><svg viewBox="0 0 52 38" aria-hidden="true">
+        <circle cx="11" cy="30" r="6" fill="#334239" />
+        <circle cx="41" cy="30" r="6" fill="#334239" />
+        <circle cx="11" cy="30" r="2" fill="#e4eadc" />
+        <circle cx="41" cy="30" r="2" fill="#e4eadc" />
+        <path d="M7 25h11l5-12h14l6 12h3v3H32l-4-7h-5l-3 7H7z" fill="#ffcc00" stroke="#bc9712" stroke-width="1" />
+        <path d="M22 13h8l-1-3h-8zM37 13l-2-7h6" fill="none" stroke="#334239" stroke-width="2" stroke-linecap="round" />
+        <rect x="4" y="12" width="13" height="12" rx="2" fill="#ffcc00" stroke="#bc9712" />
+        <path d="M7 16h7" stroke="#334239" stroke-width="2" />
+      </svg></div>
     <div class="city-label"><span>✳</span> POSTSTADT <small>DEINE KLEINE WELT</small></div>
     <div class="message" id="message" aria-live="polite">Bereit für deine nächste Mission!</div>
     <div class="error" id="error" role="alert" hidden></div>
   </div>
 </body>
+
 </html>

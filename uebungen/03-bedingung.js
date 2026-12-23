@@ -1,5 +1,6 @@
-// Ändere false zu true, damit der Brief zugestellt wird.
-let briefBereit = true;
+// Der Brief soll an Haus 1 zugestellt werden.
+// Ändere den Zustand des Briefs und beobachte, wie die Bedingung entscheidet.
+let briefBereit = false;
 
 if (briefBereit) {
   fahreZu("haus1");

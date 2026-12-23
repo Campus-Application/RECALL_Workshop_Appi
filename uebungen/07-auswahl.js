@@ -1,8 +1,9 @@
+// Haus 1 und Haus 3 sollen Post erhalten, Haus 2 aber nicht.
+// Ändere die Bedingung in der Schleife entsprechend.
 let haeuser = ["haus1", "haus2", "haus3"];
 
 for (let haus of haeuser) {
-  // Welches Haus soll keine Post erhalten?
-  if (haus !== "haus2") {
+  if (haus !== "haus1") {
     fahreZu(haus);
     liefere(haus);
   }

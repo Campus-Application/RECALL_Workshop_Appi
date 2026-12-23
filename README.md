@@ -21,9 +21,17 @@ Bestandteil der Website und wird mit `Strg+C` wieder beendet.
 ## Übungen bearbeiten
 
 Auf der Hauptseite eine Mission auswählen, die angegebene Datei im Ordner
-`uebungen` bearbeiten und speichern. Mit **Neu laden** wird nur die zugehörige
+`uebungen` öffnen und den Auftrag in den Kommentaren bearbeiten. In der ersten
+Mission den eigenen Namen eintragen; nach dem Speichern und Neuladen erscheint
+er im Header und in der Begrüssung. Mit **Neu laden** wird nur die zugehörige
 Stadtvorschau neu gestartet. Die Anleitung auf der Website erklärt die
-verfügbaren Befehle.
+verfügbaren Befehle. Auf schmalen Bildschirmen lässt sich die Stadtvorschau
+horizontal scrollen.
+
+Für weitere Missionen in `index.html` je einen Navigationsknopf und ein Panel
+mit derselben Missionsnummer ergänzen und in `js/stadt.js` die Nummer mit der
+Übungsdatei im Objekt `exercises` verknüpfen. Die Missionsauswahl scrollt bei
+vielen Einträgen; der angezeigte Nummernbereich passt sich automatisch an.
 
 ```text
 index.html       Hauptseite
@@ -31,7 +39,7 @@ pages/           Stadtvorschau und Anleitung
 css/             Gestaltung
 js/              Steuerung und Stadt-Befehle
 uebungen/        Eine JavaScript-Datei pro Mission
-images/          Platz für eigene Bilder
+images/          Gebäudegrafiken für die Stadtansicht
 ```
 
 Jede iframe-Vorschau führt ihre Übung in einem eigenen Web Worker aus.
@@ -49,12 +57,20 @@ In `js/stadt.js` bestimmen `roadColumns` und `roadRows` die Lage der Strassen
 in Prozent. Aus diesen Werten entstehen sowohl die sichtbaren Strassen als
 auch die Kreuzungen und Verbindungen für die Routenberechnung. Zusätzliche
 Werte in aufsteigender Reihenfolge fügen dem verbundenen Raster Strassen
-hinzu. Ziele in `destinations` liegen auf einer Strasse; für Häuser gibt
-`mailboxOffsets` den Abstand des Briefkastens zum Haltepunkt an. Neue Häuser
-brauchen ausserdem ein passendes Element mit derselben ID in
-`pages/stadt.html`. Die Grafik und die Zustelladressen müssen bei einer
-Änderung des Rasters entsprechend angepasst werden.
+hinzu. `locations` enthält für jeden Ort seinen Haltepunkt auf einer Strasse
+und seinen Typ; bei Wohnhäusern gibt `mailbox` den Abstand des Briefkastens
+zum Haltepunkt an. Zustellbare Orte brauchen ausserdem ein passendes Element
+mit derselben ID und einer `delivered`-Markierung in `pages/stadt.html`.
+Die Grafik und die Haltepunkte müssen bei einer Änderung des Rasters
+entsprechend angepasst werden.
 
-`fahreZu` hält am Briefkasten des jeweiligen Hauses. `liefere` fährt bei
-Bedarf zuerst dorthin und markiert dann die Zustellung. Auch Nachrichten
-werden in der Reihenfolge der Stadt-Befehle angezeigt.
+`fahreZu` hält am Briefkasten des jeweiligen Wohnhauses beziehungsweise am
+Haltepunkt des Orts. `liefere` fährt bei Bedarf zuerst dorthin und markiert
+die Zustellung; Parks sind nicht zustellbar. Die synchronen Abfragen
+`ortsTyp()` und `istBriefGeliefert()` berücksichtigen bereits ausgeführte
+Übungsbefehle in ihrer Reihenfolge, auch während die Animation noch läuft.
+`istBriefGeliefert()` setzt einen Ort mit Briefkasten voraus. Beim Neuladen
+werden Standort und Zustellungen zurückgesetzt.
+
+Die Zustands- und Routentests können mit `node --test tests\stadt.test.js`
+ausgeführt werden.

@@ -1,4 +1,6 @@
-// Ändere den Text zwischen den Anführungszeichen.
-let begruessung = "Hallo Hebuhans";
+// Trage deinen Namen zwischen den Anführungszeichen ein.
+// Speichere die Datei und lade die Vorschau neu.
+let name = "Dein Name";
 
-zeigeNachricht(begruessung);
+setzeName(name);
+zeigeNachricht("Hallo " + name);

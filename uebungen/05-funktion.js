@@ -1,10 +1,8 @@
-// Ergänze die Funktion: Nach der Fahrt soll Post zugestellt werden.
+// Ergänze die Funktion: Nach der Fahrt soll am Ziel Post zugestellt werden.
+// Rufe sie anschliessend auch für Haus 2 auf.
 function besucheHaus(ziel) {
   fahreZu(ziel);
-  liefere(ziel);
 }
 
 besucheHaus("haus1");
-besucheHaus("haus2");
-besucheHaus("haus3");
 

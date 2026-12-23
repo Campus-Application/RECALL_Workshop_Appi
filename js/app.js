@@ -1,5 +1,24 @@
 const buttons = document.querySelectorAll(".mission-button");
 const panels = document.querySelectorAll(".mission-panel");
+const firstFrame = document.querySelector('[data-panel="1"] iframe');
+const missionNumbers = Array.from(buttons, (button) => Number(button.dataset.mission));
+document.getElementById("mission-range").textContent =
+  String(Math.min(...missionNumbers)).padStart(2, "0") + " — " +
+  String(Math.max(...missionNumbers)).padStart(2, "0");
+
+window.addEventListener("message", (event) => {
+  if (event.source !== firstFrame.contentWindow || event.data?.typ !== "poststadt-name" ||
+      typeof event.data.name !== "string") return;
+
+  const name = event.data.name.trim();
+  document.getElementById("participant-name").textContent = name || "Dein Name";
+  const greeting = name ? "Hallo " + name : "Hallo, Poststadt!";
+  document.getElementById("greeting-nav").textContent = greeting;
+  document.getElementById("title-1").textContent = greeting;
+});
+
+firstFrame.src = firstFrame.dataset.src;
+delete firstFrame.dataset.src;
 
 buttons.forEach((button) => {
   button.addEventListener("click", () => {

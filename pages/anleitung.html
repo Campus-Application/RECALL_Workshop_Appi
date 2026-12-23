@@ -6,7 +6,7 @@
   <title>Anleitung – Poststadt</title>
   <link rel="stylesheet" href="../css/style.css">
   <style>
-    .guide{max-width:760px;margin:0 auto;padding:55px 24px 80px}.guide h1{font-size:48px}.guide h2{margin-top:38px}.guide p,.guide li{font-size:15px;line-height:1.8;color:#596b5e}.guide code{background:#fff2b5;padding:3px 5px}.guide a{font-weight:700}.guide .back{font-size:12px;text-decoration:none;letter-spacing:1px}
+    .guide{max-width:760px;margin:0 auto;padding:55px 24px 80px}.guide h1{font-size:48px}.guide h2{margin-top:38px}.guide p,.guide li{font-size:15px;line-height:1.8;color:#596b5e}.guide code{background:#fff2b5;padding:3px 5px}.guide pre{overflow-x:auto;background:#fff2b5;padding:12px;line-height:1.5}.guide pre code{padding:0}.guide a{font-weight:700}.guide .back{font-size:12px;text-decoration:none;letter-spacing:1px}
   </style>
 </head>
 <body>
@@ -18,20 +18,45 @@
     <h2>So funktioniert's</h2>
     <ol>
       <li>Wähle eine Mission und öffne die angegebene Datei im Ordner <code>uebungen</code> in deinem Code-Editor.</li>
-      <li>Lies den Auftrag und ändere den JavaScript-Code. Speichere die Datei.</li>
+      <li>Lies den Auftrag in den Kommentaren der Datei und ändere den JavaScript-Code. Trage in der ersten Mission deinen Namen ein. Speichere die Datei, zum Beispiel mit <kbd>Strg</kbd> + <kbd>S</kbd>.</li>
       <li>Klicke bei der Vorschau auf <strong>Neu laden</strong>. Deine Änderungen werden sichtbar.</li>
-      <li>Probiere Dinge aus! Falls ein Fehler erscheint, prüfe zum Beispiel Anführungszeichen und Klammern.</li>
+      <li>Beobachte die Stadt und prüfe, ob sie den Auftrag erfüllt. Probiere Dinge aus und lade die Vorschau nach jeder gespeicherten Änderung neu.</li>
     </ol>
+    <p>Die Missionsauswahl lässt sich scrollen. Auf einem schmalen Bildschirm kannst du auch die Stadtvorschau seitlich scrollen.</p>
     <h2>Deine Stadt-Befehle</h2>
     <ul>
       <li><code>zeigeNachricht("Hallo!");</code> zeigt einen Text in der Stadt an.</li>
-      <li><code>fahreZu("haus1");</code> fährt auf den Strassen zum Briefkasten. Ziele: <code>post</code> und <code>haus1</code> bis <code>haus9</code>.</li>
-      <li><code>liefere("haus1");</code> stellt bei einem Haus zu. Falls nötig, fährt der Töff zuerst zum Briefkasten. Erlaubt sind <code>haus1</code> bis <code>haus9</code>.</li>
+      <li><code>setzeName(name);</code> übernimmt den Namen aus der ersten Mission in den Header und den Missionstitel. In den anderen Missionen hat dieser Befehl keine sichtbare Wirkung.</li>
+      <li><code>fahreZu("haus1");</code> fährt auf den Strassen zum gewünschten Ort. Bei einem Wohnhaus hält der Töff am Briefkasten.</li>
+      <li><code>liefere("haus1");</code> stellt dort Post zu und markiert die Zustellung. Falls nötig, fährt der Töff zuerst zum Ziel. Das funktioniert bei Wohnhäusern, öffentlichen Gebäuden und der Poststelle, aber nicht in Parks.</li>
+      <li><code>istBriefGeliefert()</code> prüft den Briefkasten am aktuellen Ort und gibt <code>true</code> oder <code>false</code> zurück. Ohne Briefkasten erscheint eine Fehlermeldung.</li>
+      <li><code>ortsTyp()</code> gibt den Typ des aktuellen Orts als Text zurück: <code>"wohnhaus"</code>, <code>"oeffentlichesGebaeude"</code>, <code>"poststelle"</code> oder <code>"park"</code>.</li>
     </ul>
-    <p>Fahrten, Zustellungen und Nachrichten werden in der Reihenfolge deiner Befehle angezeigt. Du kannst dieselben Befehle mehrmals verwenden. Jede Mission startet mit einer eigenen Stadt: Änderungen an einer Übungsdatei verändern die anderen Missionen nicht. Verwende für die Übungen die Stadt-Befehle; direkter Zugriff auf die Webseite und verzögerte Befehle mit <code>setTimeout</code> sind nicht vorgesehen.</p>
+    <p>Als Ziele stehen <code>haus1</code> bis <code>haus9</code>, <code>post</code>, <code>cafe</code>, <code>dorfladen</code>, <code>schule</code>, <code>bahnhof</code>, <code>stadtpark</code> und <code>obstgarten</code> zur Verfügung. Café, Dorfladen, Schule und Bahnhof zählen zu den öffentlichen Gebäuden. Nur Wohnhäuser haben Briefkästen.</p>
+    <p>Zum Beispiel kannst du vor einer Zustellung prüfen, ob der Briefkasten bereits beliefert wurde:</p>
+    <pre><code>fahreZu("haus1");
+if (!istBriefGeliefert()) {
+  liefere("haus1");
+}</code></pre>
+    <p>Oder du unterscheidest den Ortstyp:</p>
+    <pre><code>fahreZu("schule");
+if (ortsTyp() === "oeffentlichesGebaeude") {
+  liefere("schule");
+}</code></pre>
+    <p>Der Töff startet bei der Poststelle. Für die Abfragen zählt der letzte Ort, den dein Code mit <code>fahreZu</code> oder <code>liefere</code> erreicht. Sie berücksichtigen vorherige Befehle sofort, auch wenn die Animation noch läuft. Fahrten, Zustellungen und Nachrichten werden in der Reihenfolge deiner Befehle angezeigt. Jede Mission startet mit einer eigenen Stadt und leeren Briefkästen; beim Neuladen wird ihr Zustand zurückgesetzt.</p>
+    <h2>JavaScript-Kurzhilfe</h2>
+    <ul>
+      <li><code>//</code> beginnt einen Kommentar. Kommentare erklären den Code und werden nicht ausgeführt.</li>
+      <li>Eine Variable merkt sich einen Wert, zum Beispiel <code>let farbe = "gelb";</code>. Texte stehen in Anführungszeichen, Zahlen und die Wahrheitswerte <code>true</code> und <code>false</code> nicht.</li>
+      <li>Eine Bedingung <code>if (...)</code> führt den Block in geschweiften Klammern nur aus, wenn sie wahr ist. <code>else</code> beschreibt den anderen Fall. <code>&gt;=</code> bedeutet «grösser oder gleich», <code>!==</code> bedeutet «nicht gleich».</li>
+      <li>Eine Liste steht in eckigen Klammern; ihre Einträge sind durch Kommas getrennt, zum Beispiel <code>["rot", "blau"]</code>. Eine <code>for...of</code>-Schleife durchläuft die Einträge nacheinander.</li>
+      <li>Eine Funktion fasst Schritte zusammen. Der Wert beim Aufruf wird an den Parameter in der Klammer übergeben. So kann dieselbe Funktion mit unterschiedlichen Werten arbeiten.</li>
+      <li>Ein Zähler ist eine Zahl in einer Variable. Du kannst sie zum Beispiel mit <code>punkte = punkte + 1;</code> erhöhen.</li>
+      <li>Ein Objekt fasst Eigenschaften zusammen, zum Beispiel <code>buch.titel</code>. Nach dem Punkt steht der Name der Eigenschaft.</li>
+    </ul>
+    <p>Verwende für die Übungen die Stadt-Befehle. Direkter Zugriff auf die Webseite und verzögerte Befehle mit <code>setTimeout</code> sind nicht vorgesehen. Pro Ausführung sind höchstens 200 Stadt-Befehle erlaubt.</p>
     <h2>Wenn etwas nicht klappt</h2>
-    <p>Eine Fehlermeldung erscheint direkt in der betroffenen Vorschau. Korrigiere den Code, speichere und lade diese Vorschau neu. Die Übungen laufen getrennt von der Hauptseite. Dauert die Ausführung zu lange, zum Beispiel wegen einer Endlosschleife, wird sie nach fünf Sekunden abgebrochen.</p>
-    <p>Wenn die Seite nicht richtig geladen wird, starte einen lokalen Webserver wie in der Datei <code>README.md</code> beschrieben.</p>
+    <p>Eine Fehlermeldung erscheint direkt in der betroffenen Vorschau. Prüfe zum Beispiel Anführungszeichen, Klammern, Kommas und die Schreibweise der Ziele. Korrigiere den Code, speichere und lade diese Vorschau neu. Dauert die Ausführung zu lange, zum Beispiel wegen einer Endlosschleife, wird sie nach fünf Sekunden abgebrochen.</p>
   </main>
 </body>
 </html>
